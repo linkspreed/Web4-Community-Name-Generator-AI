@@ -6,7 +6,8 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Loader2, Wand2 } from "lucide-react";
-import { useFormState, useFormStatus } from "react-dom";
+import React from "react"; // Import React
+import { useFormStatus } from "react-dom"; // useFormStatus remains in react-dom
 
 interface NameForgeFormProps {
   setGeneratedNames: (names: string[]) => void;
@@ -17,7 +18,7 @@ interface NameForgeFormProps {
 const initialState: GenerateNamesState = {};
 
 export function NameForgeForm({ setGeneratedNames, setIsLoading, setErrorMessage }: NameForgeFormProps) {
-  const [state, formAction] = useFormState(handleGenerateNames, initialState);
+  const [state, formAction] = React.useActionState(handleGenerateNames, initialState); // Changed to React.useActionState
   const { pending } = useFormStatus();
 
   React.useEffect(() => {
