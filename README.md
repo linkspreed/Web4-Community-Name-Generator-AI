@@ -2,8 +2,8 @@
 
 Welcome to Web4 Community Name Forge! This tool helps you generate creative and relevant names for your new community using the power of AI. Simply provide a few keywords, and let the AI brainstorm for you.
 
-![Web4 Community Name Forge Screenshot](https://placehold.co/800x450.png?text=Web4+Community+Name+Forge+UI)
-*A placeholder image of the Web4 Community Name Forge UI. Final screenshot to be added.*
+![image](https://github.com/user-attachments/assets/4b4fbb58-4153-4c28-b66f-b380cb1668a6)
+
 
 ## Features
 
