@@ -3,7 +3,7 @@ import './globals.css';
 import { Toaster } from "@/components/ui/toaster";
 
 export const metadata: Metadata = {
-  title: 'Community Name Forge',
+  title: 'Web4 Community Name Forge',
   description: 'Generate unique community names with AI.',
 };
 

@@ -1,9 +1,9 @@
-# Community Name Forge
+# Web4 Community Name Forge
 
-Welcome to Community Name Forge! This tool helps you generate creative and relevant names for your new community using the power of AI. Simply provide a few keywords, and let the AI brainstorm for you.
+Welcome to Web4 Community Name Forge! This tool helps you generate creative and relevant names for your new community using the power of AI. Simply provide a few keywords, and let the AI brainstorm for you.
 
-![Community Name Forge Screenshot](https://placehold.co/800x450.png?text=Community+Name+Forge+UI)
-*A placeholder image of the Community Name Forge UI. Final screenshot to be added.*
+![Web4 Community Name Forge Screenshot](https://placehold.co/800x450.png?text=Web4+Community+Name+Forge+UI)
+*A placeholder image of the Web4 Community Name Forge UI. Final screenshot to be added.*
 
 ## Features
 
@@ -27,8 +27,8 @@ Follow these instructions to get a copy of the project up and running on your lo
 
 1.  **Clone the repository:**
     ```bash
-    git clone https://github.com/your-username/community-name-forge.git
-    cd community-name-forge
+    git clone https://github.com/your-username/web4-community-name-forge.git
+    cd web4-community-name-forge
     ```
 
 2.  **Install dependencies:**
@@ -108,3 +108,4 @@ This project is licensed under the MIT License - see the [LICENSE.md](LICENSE.md
 -   The [Shadcn/ui](https://ui.shadcn.com/) team for the excellent component library.
 -   The [Lucide Icons](https://lucide.dev/) team for the beautiful icons.
 -   The Genkit team at Google for making AI integration easier.
+

@@ -28,7 +28,7 @@ export default function Home() {
             <Sparkles className="h-10 w-10 text-primary" />
           </div>
           <h1 className="text-4xl sm:text-5xl md:text-6xl font-bold font-headline tracking-tight bg-clip-text text-transparent bg-gradient-to-r from-primary to-accent">
-            Community Name Forge
+            Web4 Community Name Forge
           </h1>
           <p className="mt-4 text-lg sm:text-xl text-foreground/80 max-w-2xl mx-auto">
             Unleash AI creativity to find the perfect name for your community.

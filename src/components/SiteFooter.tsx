@@ -8,7 +8,7 @@ export function SiteFooter() {
           Built with <span className="text-primary font-medium">Next.js</span>, <span className="text-accent font-medium">Genkit</span>, and <span className="text-purple-400 font-medium">love</span>.
         </p>
         <a
-          href="https://github.com/your-username/community-name-forge" // Replace with actual GitHub link
+          href="https://github.com/your-username/web4-community-name-forge" // Replace with actual GitHub link
           target="_blank"
           rel="noopener noreferrer"
           className="inline-flex items-center rounded-lg bg-muted px-3 py-1 text-sm font-medium text-muted-foreground hover:bg-accent hover:text-accent-foreground transition-colors"
