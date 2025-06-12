@@ -1,3 +1,4 @@
+
 "use client"; // Top-level client component to manage state
 
 import { useState, useEffect } from 'react';
@@ -19,7 +20,7 @@ export default function Home() {
 
 
   return (
-    <div className="flex flex-col min-h-screen bg-gradient-to-br from-[hsl(var(--background))] via-[hsl(var(--primary)/5)] to-[hsl(var(--accent)/10)] dark:from-slate-900 dark:to-slate-800 bg-gradient animate-gradient-shift">
+    <div className="flex flex-col min-h-screen bg-background dark:bg-gradient-to-br dark:from-slate-900 dark:to-slate-800 dark:bg-gradient dark:animate-gradient-shift">
       <SiteHeader />
       <main className="flex-grow container mx-auto px-4 py-8 sm:px-6 lg:px-8">
         <section className="text-center py-12 md:py-16">
